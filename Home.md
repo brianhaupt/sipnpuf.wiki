@@ -1,0 +1,59 @@
+# Welcome to the Low Cost Sip-N-Puf wiki!
+
+What is it?
+A Sip-N-Puff device is used by people who have limited mobility and need to use their mouth to control electronics.  Some Sip-N-Puff devices only act as switches, while others emulate a mouse, joystick, or even keyboard.  This project is (initially anyway) going to focus on a low cost implementation focused on emulating a mouse for a PC or mobile device.
+
+There are a few other projects on the internet as open source projects but they are either more expensive, harder to assemble, or have main parts that are harder to source.  Most of the other projects also require access to 3D printed parts so I didn't see that as a hurdle, but I wanted to have a design that was easier to clean so I went with an injection molded enclosure.  I wanted to make it easy to assemble.  Although some soldering is required, none of it is critical to alignment or assembly, and all gets hidden inside the box.
+
+## Project Goals
+* Low cost
+* Easy to build
+* Uses easily attainable parts that are available as normal stock from suppliers
+* Safe and easy to use - no special drivers
+* USB Powered
+
+## Bill of materials
+All prices are listed as of the time of this page being published.  Prices are not under my control and are subject to change per the seller.
+
+* Adafruit Trinket M0 ($8.95)
+> [Adafruit.com](https://www.adafruit.com/product/3500)
+* Adafruit MPRLS Ported Pressure Sensor Breakout - 0 to 25PSI ($14.95)
+> [Adafruit.com](https://www.adafruit.com/product/3965)
+* Adafruit Analog 2-aix Thumb Joystick with Select Button + Breakout Board ($5.95)
+> [Adafruit.com](https://www.adafruit.com/product/512)
+* Polycase LP-21P Plastic Enclosure ($3.39)
+> [Polycase.com](https://www.polycase.com/lp-21p?gclid=Cj0KCQjwgo_5BRDuARIsADDEntT8Jz5PNGhTeOHcH6SAysJllJPIjIdTgPJOtlHFCvwej3dTSgC9rG4aAoSiEALw_wcB)
+> This includes hardware for inside mounts and to attach the cover
+* Medical Tubing Fitting ($0.17 - but min qty is 100 at $17.36)
+> MTLL220-1 Male Luer Integral Lock Ring to 200 Series Barb, 3/32" (2.4 mm) ID Tubing, White Nylon
+> [Luer Fitting](https://www.nordsonmedical.com/Shop/Fluid-Management/Products/MTLL220-1)
+> Free Samples are available but I don't know what the conditions are to receive them
+> CAD Models are also available in several formats if you have the means to 3D print one yourself
+* Tubing ($11.34 for 16')
+> 2.5 mm x 5 mm Silicone Translucent Tube Water Air Pump Hose Pipe, 16' Long, 0.1 inches ID
+> [Amazon.com Tubing Link](https://www.amazon.com/gp/product/B01F4BJ7PI/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)
+* Syringe Filter ($1.00 - pack of 10 for $9.99 - this is a consumable item that should be changed periodically)
+> [Amazon.com Filter Link](https://www.amazon.com/gp/product/B07D74JRMZ/ref=ppx_yo_dt_b_asin_title_o07_s01?ie=UTF8&psc=1)
+* Dental Disposable Saliva Ejectors ($8.00 for qty 100 - this is a consumable item that should be changed periodically)
+* Misc electronics parts 
+> qty 1 - 5mm LED of your favorite color
+> qty 1 - 60-150 Ohm Resistor
+> 24-28 AWG Wire
+> qty 4 - 2-56 Nylon machine bolts or hot glue gun and glue
+> qty 4 - M3-0.5 x 12mm Machine Bolt ($7.88 for qty 100) [Amazon Link](https://www.amazon.com/gp/product/B07CK58Z48/ref=ppx_yo_dt_b_asin_title_o08_s01?ie=UTF8&psc=1)
+> qty 4 - M3-0.5 Self-Lock Nylon Hex Nuts ($6.99 for qty 100) [Amazon Link](https://www.amazon.com/gp/product/B075ZZW7VL/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1)
+> Solder
+
+Tools Required
+* Soldering iron
+* Screw driver
+* Drill and bits
+* Small file or sand paper
+
+## 3D printed parts
+Mounting Plate
+Washer
+Straw Holder
+
+## Assembly Instructions
+## Software Support and Code
