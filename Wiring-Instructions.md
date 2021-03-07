@@ -1,4 +1,3 @@
-# Wiring Instructions
 **I would suggest reading fully through the instructions before beginning the assembly.**
 
 **Note:** you can click on any of the images below to see a larger version.
