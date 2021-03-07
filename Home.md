@@ -45,4 +45,7 @@ Washer
 Straw Holder
 
 ## Assembly Instructions
+
+[Wiring Instructions](https://github.com/brianhaupt/sipnpuf/wiki/Wiring-Instructions)
+
 ## Software Support and Code
