@@ -10,14 +10,16 @@ Two holes are needed on the "face" (which is actually the largest face on the bo
 
 I used a small CNC router to make the holes, but you could easily drill the round holes.  If you don't have a drill large enough, start with a smaller hole and then file it until it reaches the desired size.  A circle can be scribed onto the plastic using a marker or a sharp point can be used to scratch into the plastic.
 
-Here is a drawing of the "face" of the box:
+Here is a drawing of the "face" of the box (measurements in mm):
 
 [<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/front_holes.jpg" width="800"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/front_holes.jpg)
 
 The smaller circle in the center of the face is the mold mark that represents the center of the face.  You can use the mold mark or measure from each side to find the center.
 
 
-Two holes are also needed on the "bottom" of the box for the pressure sensor tube and the USB cable to plug into the Trinket board.  Again, I used a CNC router to make the holes, but you could easily drill holes and then use a file or knife to open up the USB port further per the drawings here:
+Two holes are also needed on the "bottom" of the box for the pressure sensor tube and the USB cable to plug into the Trinket board.  Again, I used a CNC router to make the holes, but you could easily drill holes and then use a file or knife to open up the USB port further as needed for your specific cable.
+
+Here is a drawing of the "bottom" of the box (measurements in mm):
 
 [<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/bottom_holes.jpg" width="800"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/bottom_holes.jpg)
 
