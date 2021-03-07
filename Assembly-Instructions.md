@@ -1,5 +1,9 @@
 # Assembly Instructions
-Note: you can click on any of the images below to see a larger version.
+**I would suggest reading fully through the instructions before beginning the assembly.**
+
+**Note:** you can click on any of the images below to see a larger version.
+
+**Soldering tips:**  Start out by making sure your soldering iron is hot and the tip is clean.  Use a small wet sponge or wet paper towel to clean the tip of your soldering iron.  Hold the soldering iron down onto the copper pad you want to solder to.  Then feed solder into the space between the soldering iron tip and the copper pad.  You should see the solder melt and flow across the copper pad.  If there is a pin sticking up through the hole (like when soldering the joystick to the breakout board) then you should also see the solder wick up the pin.  When soldering a wire to a pad, strip the wire about the width of the pad you are soldering to, then "tin" the wire.  This is done by melting a little bit of solder on the tip of your iron, holding it against the end of the wire and then melting a little more solder onto the wire.  You do not want a blob of solder on the end of the wire... if that happens just clean the tip of your soldering iron on a wet sponge or paper towel and then wire most of the solder off of the wire.  If the insulation melts too far back on the wire, just cut off some of the tinned wire.  To solder the tinned wire onto the tinned pad, just hold the wire on top of the pad and place the soldering iron tip down on top of the wire and wait for the wire to flow between the wire and the pad.
 
 ##Here are the main pieces that we need to wire together.  
 
@@ -68,6 +72,8 @@ Solder a wire from the Trinket board pin 4 to the third pad on the joystick.  th
 
 [<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly6.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly6.jpg)
 
+Now you can add the rest of the bolts to hold the joystick in place, tightening nuts on the other side.  You can also add the screws or hot glue to fasten the Trinket board into place.
+
 ## Optional LED
 The LED is used to give some user feedback during use of the Sip-N-Puf.  It blinks during sip and during puf actions, and also blinks a pattern when in different modes.  The Sip-N-Puf will work without the LED if you don't want the feedback.
 
@@ -81,8 +87,13 @@ I then slid some shrink tubing over the wire and resistor and shrunk it down usi
 
 In order to make room for the led to be mounted where shown, you have to cut a small chunk out of the mounting plate.  Used a side cutter, small saw or knife, or even your soldering iron, cut or melt out the portion of the mounting plate as shown.
 
-[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/led4.jpg" width="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/led4.jpg)
-[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/led5.jpg" width="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/led5.jpg)
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/led4.jpg" height="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/led4.jpg)
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/led5a.jpg" height="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/led5a.jpg)
 
+Now we just have to solder the LED into the rest of it.  Solder the positive lead from the LED to the pad on the joystick that is furthest from the pressure sensor.  This is the red wire connected to the LED.  Be careful to make sure both wires are soldered securely to the pad.
+
+Last, solder the negative lead from the LED to the pad labeled 1 on the Trinket.  This is the brown wire in the picture.
 
 [<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/led6.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/led6.jpg)
+
+Congratulations!  You are all done with the soldering portion of the project.
