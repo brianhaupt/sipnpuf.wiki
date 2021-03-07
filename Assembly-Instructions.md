@@ -1,5 +1,7 @@
 # Assembly Instructions
-Here are the main pieces that we need to wire together.  
+Note: you can click on any of the images below to see a larger version.
+
+##Here are the main pieces that we need to wire together.  
 
 ### Thumb Joystick
 [<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/joystick1.jpg" height="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/joystick1.jpg)
@@ -27,7 +29,6 @@ First we are going to make sure that all of the parts that will mount to the mou
 [<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly1.jpg" height="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly1.jpg)
 [<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly2.jpg" height="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly2.jpg)
 
-You may want to drop a few bolts through the holes to hold the joystick in place during assembly.
 
 ## Add leads to pressure sensor
 Next we are going to add wires to the pressure sensor.  The breakout board on the pressure sensor has holes for soldering wires to which would normally stick through the board and get soldered on the back.  We are going to use a method more like surface mount soldering by first melting solder onto the tops of the pads to fill in the holes.  Then we will tin some wires by melting a little bit of solder onto the ends, and then we will solder the wire across the top of the hole in the board.  This keeps the back of the breakout board smooth so as we slide it into the mounting plate the solder joints will not interfere with the mounting plate.
@@ -41,12 +42,25 @@ Next we are going to solder the wire from the VIN pad of the pressure sensor ont
 
 [<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly3.jpg" height="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly3.jpg)
 
-Next we are going to solder the communications wires and the reset wire from the pressure sensor to the Trinket.  We are going to leave the ground wire unconnected for now.
+Next we are going to solder the communications wires and the reset wire from the pressure sensor to the Trinket.  
 
 Solder the wire from the SCL pad of the pressure sensor to the pad labeled 2 on the Trinket.  This is the blue wire in the picture.
 Solder the wire form the SDA pad of the pressure sensor to the pad labeled 0 on the Trinket.  This is the green wire in the picture.
 Solder the wire from the RST pad of the pressure sensor to the pad labeled RST on the Trinket.  This is the yellow wire in the picture.
 
-[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly4.jpg" height="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly4.jpg)
-[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly5.jpg" height="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly5.jpg)
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly4.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly4.jpg)
+
+We are going to leave the ground wire (connected to the GND pad on the pressure sensor) unconnected for now.
+
+## Adding the joystick
+You may want to drop a bolt or two through the holes to hold the joystick in place during wiring.
+
+First we are going to solder the ground lead (GND) from the pressure sensor to the joystick pad closest to the pressure sensor.  At the same time, solder a second piece of wire to that pad that will go to the GND pin on the Trinket board.  We are also going to solder the other end of that second wire over to the GND pad of the Trinket.  These are the black wires in the picture. 
+
+Next we are going to solder a wire from the 3V pad on the Trinket to the joystick board on the furthest pad from the pressure sensor.  This is the red wire in the picture.
+
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly5.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly5.jpg)
+
+
+
 [<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly6.jpg" height="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly6.jpg)
