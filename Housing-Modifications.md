@@ -1,5 +1,3 @@
-# Housing Modifications
-
 One of the goals of the project was to have a piece of equipment that could easily be cleaned.  The primary means of accomplishing this was by choosing an injection molded box as the main enclosure.  I chose plastic box from [Polycase](https://www.polycase.com/lp-21p?gclid=Cj0KCQjwgo_5BRDuARIsADDEntT8Jz5PNGhTeOHcH6SAysJllJPIjIdTgPJOtlHFCvwej3dTSgC9rG4aAoSiEALw_wcB) box measuring 3.29 x 2.42 x 1.00 in / 83.57 x 61.47 x 25.40 mm in size. Here is a link to the box I used.  The site does have models available for download so if you would rather print the same box you can.  The website also has a material specification in case you are looking for that.
 
 You need to make a few modifications to the box... if you are 3D printing it, you could of course modify the box design before you print it.  If you are using the injection molded part like I did then you will have to cut some holes in.
