@@ -35,17 +35,19 @@ All prices are listed as of the time of this page being published.  Prices are n
 * qty 4 - M3-0.5 Self-Lock Nylon Hex Nuts ($6.99 for qty 100) [Amazon Link](https://www.amazon.com/gp/product/B075ZZW7VL/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1)
 * Solder
 
+## 3D printed parts
+[Click here to see the 3 parts that you have to have 3D printed.](https://github.com/brianhaupt/sipnpuf/wiki/3D-Printed-Parts)
+* Mounting Plate
+* Washer
+* Straw Holder
+
+
 ## Tools Required
 * 3D printer and filament
 * Soldering iron
 * Screw driver, hex key, small adjustable wrench
 * Drill and bits or Dremel appropriate accessories 
 * Small file or sand paper
-
-## 3D printed parts
-* Mounting Plate
-* Washer
-* Straw Holder
 
 ## Assembly Instructions
 * [Housing Modifications](https://github.com/brianhaupt/sipnpuf/wiki/Housing-Modifications)  Instructions on how to modify the main housing or where to find the files to 3D print your own.
