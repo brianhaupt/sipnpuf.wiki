@@ -12,6 +12,13 @@ I used a small CNC router to make the holes, but you could easily drill the roun
 
 Here is a drawing of the "face" of the box:
 
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/front_holes.jpg" width="800"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/front_holes.jpg)
+
+The smaller circle in the center of the face is the mold mark that represents the center of the face.  You can use the mold mark or measure from each side to find the center.
+
 
 Two holes are also needed on the "bottom" of the box for the pressure sensor tube and the USB cable to plug into the Trinket board.  Again, I used a CNC router to make the holes, but you could easily drill holes and then use a file or knife to open up the USB port further per the drawings here:
 
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/bottom_holes.jpg" width="800"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/bottom_holes.jpg)
+
+The horizonal measurements are made form the center of the box.  The vertical measurements are made from the edge of the box (the lid of the box is not shown in this drawing).
