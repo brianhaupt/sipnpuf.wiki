@@ -48,7 +48,7 @@ Solder the wire from the SCL pad of the pressure sensor to the pad labeled 2 on 
 Solder the wire form the SDA pad of the pressure sensor to the pad labeled 0 on the Trinket.  This is the green wire in the picture.
 Solder the wire from the RST pad of the pressure sensor to the pad labeled RST on the Trinket.  This is the yellow wire in the picture.
 
-[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly4.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly4.jpg)
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly4a.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly4a.jpg)
 
 We are going to leave the ground wire (connected to the GND pad on the pressure sensor) unconnected for now.
 
@@ -59,8 +59,30 @@ First we are going to solder the ground lead (GND) from the pressure sensor to t
 
 Next we are going to solder a wire from the 3V pad on the Trinket to the joystick board on the furthest pad from the pressure sensor.  This is the red wire in the picture.
 
-[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly5.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly5.jpg)
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly5a.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly5a.jpg)
+
+The last two wires to connect are for the joystick x and y axis signal that will run into A/D pins on the trinket.  
+
+Solder a wire from the Trinket board pin 3 to the second pad on the joystick.  This is the gray wire in the picture.
+Solder a wire from the Trinket board pin 4 to the third pad on the joystick.  this is the orange wire in the picture.
+
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly6.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly6.jpg)
+
+## Optional LED
+The LED is used to give some user feedback during use of the Sip-N-Puf.  It blinks during sip and during puf actions, and also blinks a pattern when in different modes.  The Sip-N-Puf will work without the LED if you don't want the feedback.
+
+If you would like to add the LED then we just have a little more work to do.  I used an LED holder where you put the leads of the LED through a rubber grommet before soldering to the LED.  I trimmed the longer lead of the LED (positive lead - Cathode) and soldered a resistor (with its leads also trimmed) to it.  I then soldered a wire to the other side of the resistor.  This is the side of the LED with the red wire in the picture.  I then trimmed the shorter wire on the LED (negative - Cathode) and soldered a wire onto it. 
+
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/led1.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/led1.jpg)
+
+I then slid some shrink tubing over the wire and resistor and shrunk it down using a heat gun.  If you don't have shrink tubing you can also use electrical tape or even hot glue to cover the bare leads.  If you have heat shrink tubing but not a heat gun then you can use a match or the barrel of the soldering iron to shrink down the tubing... just be careful not to melt the solder on the inside or your solder joint will come apart.
+
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/led2.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/led2.jpg)
+
+In order to make room for the led to be mounted where shown, you have to cut a small chunk out of the mounting plate.  Used a side cutter, small saw or knife, or even your soldering iron, cut or melt out the portion of the mounting plate as shown.
+
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/led4.jpg" width="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/led4.jpg)
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/led5.jpg" width="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/led5.jpg)
 
 
-
-[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly6.jpg" height="300"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly6.jpg)
+[<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/led6.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/led6.jpg)
