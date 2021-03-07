@@ -1,5 +1,3 @@
-# Software Updates and Installation
-
 **NOTE:** All of the files you need to get the Trinket ready can be found on this GitHub space.  If you want to run later versions of any of the software provided by Adafruit, you can find it in the links listed at the bottom of this page.
 
 The main computing device in this design is the Adafruit Trinket M0 microcontroller board.  It is programmed using CircuitPython so you don't need any installs, IDEs or compilers on your machine.  You can use any computer, even ChromeBooks or computers you can't install software on to setup your Sip-N-Puf.  You can even modify the code with the exact same setup.  
