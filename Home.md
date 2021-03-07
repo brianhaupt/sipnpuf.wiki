@@ -52,3 +52,4 @@ All prices are listed as of the time of this page being published.  Prices are n
 * [Wiring Instructions](https://github.com/brianhaupt/sipnpuf/wiki/Wiring-Instructions)  Step-by-step wiring instructions to help you through the soldering portion of the project.
 
 ## Software Support and Code
+https://github.com/brianhaupt/sipnpuf/wiki/Software-Updates-and-Installation
