@@ -60,4 +60,5 @@ Make sure you orient the parts in the way that makes most sense on your printer.
 * [Wiring Instructions](https://github.com/brianhaupt/sipnpuf/wiki/Wiring-Instructions)  Step-by-step wiring instructions to help you through the soldering portion of the project.
 
 ## Software Support and Code
-https://github.com/brianhaupt/sipnpuf/wiki/Software-Updates-and-Installation
+* [Software Updates and Installation](https://github.com/brianhaupt/sipnpuf/wiki/Software-Updates-and-Installation) Instructions to get it up and running fast
+* Software structure More information about the application code in case you want to modify it, or just learn more about it.
