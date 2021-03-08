@@ -53,6 +53,7 @@ Make sure you orient the parts in the way that makes most sense on your printer.
 * Screw driver, hex key, small adjustable wrench
 * Drill and bits or Dremel appropriate accessories 
 * Small file or sand paper
+* Hot glue gun and glue
 
 ## Assembly Instructions
 * [Housing Modifications](https://github.com/brianhaupt/sipnpuf/wiki/Housing-Modifications)  Instructions on how to modify the main housing or where to find the files to 3D print your own.
