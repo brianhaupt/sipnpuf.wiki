@@ -49,10 +49,12 @@ Make sure you orient the parts in the way that makes most sense on your printer.
 
 ## Tools Required
 * 3D printer and filament
-* Soldering iron
-* Screw driver, hex key, small adjustable wrench
-* Drill and bits or Dremel appropriate accessories 
+* Drill and bits or Dremel with appropriate accessories 
 * Small file or sand paper
+* Soldering iron
+* Wire cutter/stripper
+* Screw driver, hex key, small adjustable wrench
+* Knife
 * Hot glue gun and glue
 
 ## Assembly Instructions
