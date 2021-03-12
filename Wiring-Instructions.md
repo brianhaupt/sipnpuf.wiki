@@ -71,7 +71,7 @@ Solder a wire from the Trinket board pin 4 to the third pad on the joystick.  th
 
 [<img src="https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly6.jpg" width="500"/>](https://github.com/brianhaupt/sipnpuf/blob/main/images/assembly6.jpg)
 
-Now you can add the rest of the bolts to hold the joystick in place, tightening nuts on the other side.  You can also add the screws or hot glue to fasten the Trinket board into place.
+Now you can add the rest of the bolts to hold the joystick in place, tightening nuts on the other side.  You may want to hold off on mounting the Trinket board into place until you get the mounting plate into the box.
 
 ## Optional LED
 The LED is used to give some user feedback during use of the Sip-N-Puf.  It blinks during sip and during puf actions, and also blinks a pattern when in different modes.  The Sip-N-Puf will work without the LED if you don't want the feedback.
