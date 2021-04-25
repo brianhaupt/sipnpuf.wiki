@@ -5,6 +5,27 @@ A Sip-N-Puff device is used by people who have limited mobility and need to use 
 
 There are a few other projects on the internet as open source projects but they are either more expensive, harder to assemble, or have main parts that are harder to source.  Most of the other projects also require access to 3D printed parts so I didn't see that as a hurdle, but I wanted to have a design that was easier to clean so I went with an injection molded enclosure.  I wanted to make it easy to assemble.  Although some soldering is required, none of it is critical to alignment or assembly, and all gets hidden inside the box.
 
+## Operating Instructions
+Mount the Sip-N-Puf so it is easily reachable by the user.
+Plug the device into a PC, tablet, or phone that 
+Sip and Puf actions emulate left and right click actions
+Moving the joystick with your lips, tongue, mouth, or cheek moves the mouse cursor on the screen.  The further you move the joystick from the center, the faster the mouse moves.
+Holding a Puf action switches the device between mouse cursor movement mode and scrolling mode.  When in scrolling mode, moving the joystick up and down acts like the wheel on the mouse.  Moving the joystick side-to-side is ignored in scrolling mode.
+
+## Customizations
+Several customizations are possible just by editing a simple text file that is stored right on the Sip-N-Puf device.  This includes 
+* Swapping horizontal and vertical axis, inverting the horizontal axis, and inverting the vertical axis; which allows you to orient the device in any orientation that is needed.
+* Defining the maximum reach in each direction (up, down, left, and right) individually so that any limitations in movement can be accommodated.  Values are normalized to -1.0 to 1.0 so setting values outside of this range may have undesired results.
+* Defining a dead-band in each direction to help avoid unwanted movements around the center of the joystick (no mouse movement).  Values should remain inside the ranges that were set for the maximum reach.
+* Adding an exponential factor (squared input) to the joystick movement.  This will help move the mouse more accurately at slower speeds, while not giving up faster speeds at the joystick is pushed out toward its maximum reach.
+* Changing the maximum mouse speed (This has a similar effect as the mouse setting in your operating system, but is independent).
+* Adjustable delay before switching modes between mouse and scrolling modes.
+* Adjustable scroll speed and delay between scroll actions.  Changing the sign of the scroll speed will reverse the direction of scrolling.  This allows you to reverse the action taken by the mouse wheel.
+* Independent adjustable thresholds for the strength of the Sip and Puf actions.
+* Swapping the Sip and Puf actions (swapping left and right click).
+
+Open settings.py file on the SIPNPUF drive in a text editor such as "Notepad".  Adjust values after the equal sign ('=') for each setting.  Values of "True" and "False" are acceptable for any of the boolean values, while numbers including a floating point and an optional negative sign are acceptable for many of the other settings.  After the file is saved (or the editor is closed after saving),  the device will reset and start using the new settings. 
+
 ## Project Goals
 * Low cost
 * Easy to build
