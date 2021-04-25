@@ -12,7 +12,7 @@ Sip and Puf actions emulate left and right click actions
 Moving the joystick with your lips, tongue, mouth, or cheek moves the mouse cursor on the screen.  The further you move the joystick from the center, the faster the mouse moves.
 Holding a Puf action switches the device between mouse cursor movement mode and scrolling mode.  When in scrolling mode, moving the joystick up and down acts like the wheel on the mouse.  Moving the joystick side-to-side is ignored in scrolling mode.
 
-## Customizations
+### Customizations
 Several customizations are possible just by editing a simple text file that is stored right on the Sip-N-Puf device.  This includes 
 * Swapping horizontal and vertical axis, inverting the horizontal axis, and inverting the vertical axis; which allows you to orient the device in any orientation that is needed.
 * Defining the maximum reach in each direction (up, down, left, and right) individually so that any limitations in movement can be accommodated.  Values are normalized to -1.0 to 1.0 so setting values outside of this range may have undesired results.
