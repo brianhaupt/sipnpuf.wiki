@@ -6,11 +6,11 @@ A Sip-N-Puff device is used by people who have limited mobility and need to use 
 There are a few other projects on the internet as open source projects but they are either more expensive, harder to assemble, or have main parts that are harder to source.  Most of the other projects also require access to 3D printed parts so I didn't see that as a hurdle, but I wanted to have a design that was easier to clean so I went with an injection molded enclosure.  I wanted to make it easy to assemble.  Although some soldering is required, none of it is critical to alignment or assembly, and all gets hidden inside the box.
 
 ## Operating Instructions
-Mount the Sip-N-Puf so it is easily reachable by the user.
-Plug the device into a PC, tablet, or phone that 
-Sip and Puf actions emulate left and right click actions
-Moving the joystick with your lips, tongue, mouth, or cheek moves the mouse cursor on the screen.  The further you move the joystick from the center, the faster the mouse moves.
-Holding a Puf action switches the device between mouse cursor movement mode and scrolling mode.  When in scrolling mode, moving the joystick up and down acts like the wheel on the mouse.  Moving the joystick side-to-side is ignored in scrolling mode.
+1. Mount the Sip-N-Puf so it is easily reachable by the user.
+2. Plug the device into a PC, tablet, or phone that the device is to be used with.
+3. Sipping and Puffing actions emulate left and right click actions.
+4. Move the joystick with your lips, tongue, mouth, or cheek to move the mouse cursor on the screen.  The further you move the joystick from the center, the faster the mouse moves.
+5. Holding a Puf action switches the device between mouse cursor movement mode and scrolling mode.  When in scrolling mode, moving the joystick up and down acts like the wheel on the mouse.  Moving the joystick side-to-side is ignored in scrolling mode.
 
 ### Customizations
 Several customizations are possible just by editing a simple text file that is stored right on the Sip-N-Puf device.  This includes 
